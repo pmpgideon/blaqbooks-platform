@@ -1,7 +1,7 @@
 ---
 name: BlaqBooks Feature Request
 about: Propose a new feature or improvement for BlaqBooks
-title: "[FEATURE] "
+title: " "
 labels: "type: feature"
 assignees: ""
 ---
