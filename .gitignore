@@ -1,53 +1,53 @@
-# Environment variables and secrets
+Environment variables and secrets
 .env
 .env.*
 !.env.example
 
-# Dependencies
+Dependencies
 node_modules/
 vendor/
 
-# Build outputs
+Build outputs
 dist/
 build/
 .next/
 out/
 
-# Logs
+Logs
 logs/
-*.log
+.log
 npm-debug.log*
 yarn-debug.log*
 pnpm-debug.log*
 
-# Operating system files
+Operating system files
 .DS_Store
 Thumbs.db
 Desktop.ini
 
-# Editor and IDE files
+Editor and IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# Temporary files
+Temporary files
 tmp/
 temp/
 *.tmp
 *.bak
 
-# Test and coverage outputs
+Test and coverage outputs
 coverage/
 .nyc_output/
 
-# Local configuration and credentials
+Local configuration and credentials
 *.pem
 *.key
 credentials.json
 secrets.json
 
-# Database files
+Database files
 *.sqlite
 *.sqlite3
 *.db
