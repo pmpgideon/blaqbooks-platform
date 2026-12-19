@@ -2,7 +2,7 @@ blaqbooks-platform
 Source code and product development repository for BlaqBooks, a digital publishing and ebook platform/network. 
 BlaqBooks
 
-BlaqBooks is a digital publishing network filled with black stories and black voices. Discover stories worth carrying with you from independent authors.**
+BlaqBooks is a digital publishing network filled with black stories and black voices. Discover stories worth carrying with you from independent authors.
 
 This publishing platform provides readers with access to engaging collection of digital books, whether its being fiction, non-fiction, contemporary novels, romamnce, drama, urban romance, poetry, manuals and stories from emerging and established writers gives breathe to modern and current litrary works on BlaqBooks.net.&#x20;
 
